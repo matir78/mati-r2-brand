@@ -1,0 +1,1 @@
+{"name":"@matir2/brand","version":"1.0.0","type":"module","description":"Reusable mati_R2 brand web component","exports":"./src/mati-r2-logo.js","files":["src","assets","README.md"],"sideEffects":true,"license":"UNLICENSED","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","check":"node --check src/mati-r2-logo.js"},"devDependencies":{"vite":"^6.0.0"}}
